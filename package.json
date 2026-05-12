@@ -1,0 +1,27 @@
+{
+  "name": "office-ai-assistant",
+  "version": "1.0.0",
+  "description": "Office AI Assistant with Gemini",
+  "main": "server.js",
+
+  "type": "module",
+
+  "scripts": {
+    "start": "node server.js"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+
+  "dependencies": {
+    "@google/genai": "^2.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "mammoth": "^1.12.0",
+    "multer": "^2.0.2",
+    "pdf-parse-debugging-disabled": "^1.1.1",
+    "xlsx": "^0.18.5"
+  }
+}

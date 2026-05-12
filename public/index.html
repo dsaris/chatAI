@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Office AI Assistant</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- markdown -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <aside class="sidebar">
+
+      <h2>📄 Office AI</h2>
+
+      <p>
+        AI Assistant untuk dokumen kantor
+      </p>
+
+      <div class="feature-list">
+
+        <div>✅ PDF Summary</div>
+        <div>✅ Q&A Dokumen</div>
+        <div>✅ SOP Assistant</div>
+        <div>✅ Spreadsheet AI</div>
+
+      </div>
+
+    </aside>
+
+    <main class="main">
+
+      <div id="chat-box"></div>
+
+      <div class="upload-area">
+
+        <input
+          type="file"
+          id="file-input"
+          accept=".pdf,.docx,.xlsx,.csv"
+        />
+
+      </div>
+
+      <form id="chat-form">
+
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Tanyakan sesuatu..."
+        />
+
+        <button type="submit">
+          Kirim
+        </button>
+
+      </form>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
